@@ -1,0 +1,1 @@
+body{margin:0;font-family:Arial;background:#111;color:#fff}.hero{display:flex;min-height:100vh;flex-direction:column;justify-content:center;align-items:center}.btn{background:#d00;color:#fff;padding:14px 22px;text-decoration:none;border-radius:8px}.plans{display:flex;gap:15px;margin-top:20px}.plans div{background:#222;padding:16px;border:1px solid #d00}
